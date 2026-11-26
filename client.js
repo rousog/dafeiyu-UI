@@ -38,7 +38,7 @@
 
       /** The character is shared by both palettes; only scene and scrim differ. */
       const FIGURE = {
-        file: 'dafeiyu.png',
+        file: 'dafeiyu-adult.png',
         /** Character box, as fractions of the frame. */
         width: 0.38,
         centerX: 0.78,

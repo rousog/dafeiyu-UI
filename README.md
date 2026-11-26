@@ -44,7 +44,7 @@ github:<你的用户名>/dafeiyu-UI
 
 ```js
 const FIGURE = {
-  file: 'dafeiyu.png',   // ← 换成你的人物图
+  file: 'dafeiyu-adult.png',   // ← 换成你的人物图
   width: 0.38,           // 宽度占屏比
   centerX: 0.78,         // 水平中心（0=最左，1=最右）
   topGap: 0.1,           // 头顶留空
@@ -83,7 +83,8 @@ dafeiyu-ui/
 ├── index.js              Host 半（空壳，无逻辑）
 ├── client.js             Client 半（全部代码）
 ├── lib/assets/           图片资源（路径名固定）
-│   ├── dafeiyu.png           鲨鱼娘（透明 PNG）
+│   ├── dafeiyu-adult.png     成女版鲸鱼娘（当前使用）
+│   ├── dafeiyu-chibi.png     Q 版鲸鱼娘（备选）
 │   ├── scene-ocean.svg       深色场景
 │   └── scene-sky.svg         浅色场景
 ├── locale/{en,zh}.json   插件页显示的名称与描述
