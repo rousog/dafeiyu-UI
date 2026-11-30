@@ -22,7 +22,7 @@
 3. 填入：
 
 ```
-github:<你的用户名>/dafeiyu-UI
+github:rousog/dafeiyu-UI
 ```
 
 装好后左侧栏导航区会出现 **主题** 图标，点进去可以切换深浅色。
